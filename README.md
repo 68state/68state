@@ -3,6 +3,9 @@ work in progress am so sorryz
 <div align="center">
   <img width="345" src="https://github.com/user-attachments/assets/65b5fe87-d672-4253-99ca-34f19246ad26" align="left" />
 </div>
+<p align="left">
+  ${\color{#b55d3e}{\textsf{✦}}}$
+</p>
 
 <details>
   <summary></summary>
