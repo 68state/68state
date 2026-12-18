@@ -1,4 +1,8 @@
-<a href="https://youtu.be/yYDmaexVHic"><img width="1920" src="https://github.com/user-attachments/assets/69fd4609-4e7e-485b-b89b-19faa8391f4c" /></a>
+work in progress am so sorryz
+
+<p align="center">
+  <img width="545" src="https://github.com/user-attachments/assets/65b5fe87-d672-4253-99ca-34f19246ad26" align="left" />
+</p>
 
 <details>
   <summary></summary>
